@@ -48,6 +48,8 @@ You can deny camera permission through your device settings, but you will not be
 
 We retain uploaded receipt data for as long as necessary to provide the app’s functionality, comply with legal obligations, resolve disputes, and enforce our agreements.
 
+If your registration is not completed, we keep the details you provided for up to 90 days, only to help you complete it. After that they are deleted automatically.
+
 ## Children’s Privacy
 
 Vectox is not intended for children under 13, and we do not knowingly collect personal information from children under 13.
