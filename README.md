@@ -50,6 +50,8 @@ We retain uploaded receipt data for as long as necessary to provide the app’s 
 
 If your registration is not completed, we keep the details you provided for up to 90 days, only to help you complete it. After that they are deleted automatically.
 
+Notifications and request views: we record whether and when you opened an app notification (push), and how many times and when you viewed a request or its offers, so that we can help you better when something goes wrong. Only the Vectox support team can see this information, and it is deleted automatically after 30 days.
+
 ## Children’s Privacy
 
 Vectox is not intended for children under 13, and we do not knowingly collect personal information from children under 13.
