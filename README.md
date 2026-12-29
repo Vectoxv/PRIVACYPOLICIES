@@ -52,6 +52,8 @@ If your registration is not completed, we keep the details you provided for up t
 
 Notifications and request views: we record whether and when you opened an app notification (push), and how many times and when you viewed a request or its offers, so that we can help you better when something goes wrong. Only the Vectox support team can see this information, and it is deleted automatically after 30 days.
 
+Pickup with authorization (click & collect): when you ask a courier to collect an order from a store on your behalf, we create an authorization (PDF) that contains only the courier's full name (no ID number or date of birth), the order number and name, and the store. You sign it with gov.gr ("Digital document certification"), which adds your full name, father's name and tax number (AFM), together with a verification code and a QR code. We keep our PDF, the signed file (if you send it to us) and the verification code / QR link only so that the courier can collect the order on your behalf. They can be seen by you, the courier who has taken the delivery, the store (when it checks the authorization on gov.gr with the QR code) and the Vectox support team. We do not check the code automatically with gov.gr. The files, the code and the link are deleted automatically 30 days after the request is delivered (or cancelled).
+
 ## Children’s Privacy
 
 Vectox is not intended for children under 13, and we do not knowingly collect personal information from children under 13.
