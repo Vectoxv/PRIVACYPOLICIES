@@ -18,6 +18,9 @@ We may also collect basic technical information necessary for the app to functio
 ### Couriers: identification document
 If you register as a courier, we keep the type of your identification document (Greek ID card, passport, residence permit, driving licence, ID card of another EU country, or another document you describe), its number exactly as printed on it and, for a residence permit, its expiry date. You give them when you register; for couriers who registered before 31 December 2026 we filled them in from the document photo you had already uploaded, and a Vectox administrator checks them. We use them to identify you as a courier, to remind you to renew a residence permit before it expires and, only while we have enabled this option, to print your document type and number on the pickup authorizations of the click & collect deliveries you take, so that the store can check who collects the order. They can be seen by the Vectox administrators and, while that option is enabled, by the customer and the store of each click & collect delivery you take (on the authorization). Every change is recorded (who made it and when). You can ask us for them or ask us to correct them at any time. They are deleted when your account is deleted.
 
+### Professionals: bank details
+If you are a courier or transporter, we keep your IBAN, the account holder's name and, where we ask for it, a bank document, to pay you by bank transfer through Viva Wallet. We check that the holder is you or your business. You (masked, except the last digits) and Vectox administrators can see them; they are shared with Viva Wallet only to make the payment. Every change is logged. They are kept while your account is active and as long as the law requires for payments made.
+
 ## How We Use Your Information
 
 We use the information collected to:
