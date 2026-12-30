@@ -21,6 +21,9 @@ If you register as a courier, we keep the type of your identification document (
 ### Professionals: bank details
 If you are a courier or transporter, we keep your IBAN, the account holder's name and, where we ask for it, a bank document, to pay you by bank transfer through Viva Wallet. We check that the holder is you or your business. You (masked, except the last digits) and Vectox administrators can see them; they are shared with Viva Wallet only to make the payment. Every change is logged. They are kept while your account is active and as long as the law requires for payments made.
 
+### Stores: interest form
+When you fill in the "Register your interest" form for stores (vectox.gr/eshop), we collect your full name, your store's name, your phone number and email and, if you provide them, your eshop's website, the platform you use, your store's area and what you sell. We use them only to contact you about the partnership you asked for. Only the Vectox team can see them. We keep them for as long as needed for this contact and delete them whenever you ask us at info@vectox.gr.
+
 ## How We Use Your Information
 
 We use the information collected to:
